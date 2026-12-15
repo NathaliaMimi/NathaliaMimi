@@ -1,6 +1,6 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Nathalia%20Mimi&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20%7C%20IoT&descAlignY=60&descSize=16)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=36BCF7&vCenter=true&width=600&lines=Desenvolvedora+de+Software;Full+Stack+Development;Internet+of+Things;Transformando+ideias+em+solucoes)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=36BCF7&vCenter=true&width=600&lines=Desenvolvedora+de+Software;Full+Stack+Development;Internet+of+Things)
 
 ---
 
